@@ -13,7 +13,7 @@ function setup() {
 }
 
 function draw() {
-  background(30);
+  background(255, 255, 0);
   if (gameState === 'start') {
     fill(255);
     textSize(28);
