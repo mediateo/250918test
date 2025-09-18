@@ -1,8 +1,8 @@
-
 // 벽돌깨기 게임 (p5.js, 모바일 터치 지원)
 let paddle, ball, bricks = [], rows = 5, cols = 8;
 let gameState = 'start';
 let score = 0;
+
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
